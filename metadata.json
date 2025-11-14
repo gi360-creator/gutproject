@@ -1,0 +1,7 @@
+{
+  "name": "Gut Intelligence Report November - New Login Changes (12 Nov)",
+  "description": "An AI-powered application that analyzes gut microbiome data and patient symptoms to generate a comprehensive, personalized health report with actionable recommendations.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
